@@ -1,0 +1,5 @@
+aiogram
+telethon
+pymongo
+dnspython
+cryptg
